@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+    <h2>비밀번호 찾기</h2>
+    <form th:action="@{/forgot}" method="post">
+        <label>Email: <input type="email" name="email"/></label><br/>
+        <button type="submit">인증코드 받기</button>
+    </form>
+    <a th:href="@{/login}">로그인으로 돌아가기</a>
+
+</body>
+</html>
+

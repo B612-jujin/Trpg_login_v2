@@ -1,0 +1,11 @@
+<h2>인증코드 확인</h2>
+<form th:action="@{/verify}" method="post">
+    <div style="background-color: darkturquoise">
+        <a>Email:</a>
+        <h5 th:value="${email}"></h5> </div>
+
+    <input type="hidden" name="email" th:value="${email}" />
+    <label>Code: <input type="text" name="code"/></label><br/>
+    <button type="submit">인증</button>
+</form>
+<div th:text="${error}"></div>

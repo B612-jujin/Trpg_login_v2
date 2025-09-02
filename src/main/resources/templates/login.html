@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Login</title></head>
+<body>
+<h2>로그인</h2>
+<form th:action="@{/login}" method="post">
+    <label>Username: <input type="text" name="username"/></label><br/>
+    <label>Password: <input type="password" name="password"/></label><br/>
+    <button type="submit">Login</button>
+</form>
+<a th:href="@{/register}">회원가입</a> |
+<a th:href="@{/forgot}">비밀번호 찾기</a>
+</body>
+</html>
